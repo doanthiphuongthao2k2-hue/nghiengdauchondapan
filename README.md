@@ -1,9 +1,9 @@
-# Nghiêng đầu đong nước
+# Ai đang trốn dưới biển?
 
 Trò chơi ôn tập phép cộng, trừ với đơn vị lít.
 
 ## Cách chơi
-1. Bấm "Bắt đầu chơi" và cho phép dùng máy ảnh.
+1. Bấm "Lặn xuống biển!" và cho phép dùng máy ảnh.
 2. Nghiêng đầu sang trái hoặc phải về phía đáp án, giữ khoảng 1 giây.
 3. Giữ đầu thẳng lại trước khi chọn câu tiếp theo.
 
